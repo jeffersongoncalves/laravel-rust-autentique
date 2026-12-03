@@ -2,6 +2,10 @@
 
 # Laravel Rust Autentique
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-autentique?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-autentique/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-autentique/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-autentique/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-autentique?style=flat-square)](LICENSE.md)
+
 [Autentique](https://www.autentique.com.br) (Brazilian e-signature) GraphQL client for [Laravel for Rust](https://laravel.com/rust): account, documents (with file upload), signers, signature links and folders, plus webhook signature verification and event parsing. Built on the framework's HTTP client — `laravel::http::client::fake()` works in your tests.
 
 Rust port of [jeffersongoncalves/laravel-autentique](https://github.com/jeffersongoncalves/laravel-autentique). The PHP package's database models and queued jobs aren't part of this crate. Store what you need from the webhook events yourself.
