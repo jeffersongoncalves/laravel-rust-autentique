@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-autentique](https://github.com/jefferso
 
 ```toml
 [dependencies]
-laravel-rust-autentique = { git = "https://github.com/jeffersongoncalves/laravel-rust-autentique" }
+laravel-rust-autentique = "0.2"
 ```
 
 ```rust
