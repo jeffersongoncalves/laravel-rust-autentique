@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-autentique"
+name = "jeffersongoncalves-laravel-rust-autentique"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Autentique e-signature GraphQL client for Laravel for Rust: docum
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-autentique"
 keywords = ["laravel", "autentique", "e-signature", "graphql", "brazil"]
+
+[lib]
+name = "laravel_rust_autentique"
 
 [dependencies]
 hex = "0.4.3"
