@@ -14,7 +14,7 @@ name = "laravel_rust_autentique"
 [dependencies]
 hex = "0.4.3"
 hmac = "0.13.0"
-laravel-rust = { version = "0.2.0", default-features = false }
+laravel-rust = { version = "0.3.0", default-features = false }
 serde = "1.0.229"
 serde_json = "1.0.154"
 sha2 = "0.11.3"
